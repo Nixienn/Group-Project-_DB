@@ -4,6 +4,7 @@
 <html>
 <head>
     <title>Borrowers</title>
+    <link rel="stylesheet" href="Theme.css">
 </head>
 <body>
 
