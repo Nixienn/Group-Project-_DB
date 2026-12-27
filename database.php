@@ -12,3 +12,5 @@ if ($conn->connect_error) {
 
 echo "";
 ?>
+
+<link rel="stylesheet" href="Theme.css">
