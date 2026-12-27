@@ -1,6 +1,8 @@
 <?php include 'database.php'; ?>
 <html>
-<head><title>History</title></head>
+<head><title>History</title>
+<link rel="stylesheet" href="Theme.css">
+</head>
 <body>
 <?php include 'menu.php'; ?>
 <h2>Equipment History (Equipment_Hist)</h2>
