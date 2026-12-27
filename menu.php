@@ -12,3 +12,5 @@
 <a href="history.php">History</a>
 </p>
 <hr>
+
+<link rel="stylesheet" href="Theme.css">
