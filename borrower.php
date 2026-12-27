@@ -21,6 +21,7 @@ function next_id($conn, $table, $column, $prefix, $length) {
 <html>
 <head>
     <title>Add Borrower</title>
+    <link rel="stylesheet" href="Theme.css">
 </head>
 
 <body>
