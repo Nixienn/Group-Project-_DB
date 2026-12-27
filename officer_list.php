@@ -1,6 +1,8 @@
 <?php include 'database.php'; ?>
 <html>
-<head><title>Officers</title></head>
+<head><title>Officers</title>
+<link rel="stylesheet" href="Theme.css">
+</head>
 <body>
 <?php include 'menu.php'; ?>
 <h2>Officers</h2>
