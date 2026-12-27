@@ -1,4 +1,5 @@
 <?php include 'database.php'; ?>
+<?php include 'Theme.css'; ?>
 <html>
 <head><title>Campus Equipment Loan</title></head>
 <body>
