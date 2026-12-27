@@ -1,6 +1,8 @@
 <?php include 'database.php'; ?>
 <html>
-<head><title>Delete Borrower</title></head>
+<head><title>Delete Borrower</title>
+<link rel="stylesheet" href="Theme.css">
+</head>
 <body>
 <?php include 'menu.php'; ?>
 <h2>Delete Borrower</h2>
