@@ -1,6 +1,8 @@
 <?php include 'database.php'; ?>
 <html>
-<head><title>New Loan</title></head>
+<head><title>New Loan</title>
+<link rel="stylesheet" href="Theme.css">
+</head>
 <body>
 <?php include 'menu.php'; ?>
 <h2>Create New Loan</h2>
