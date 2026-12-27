@@ -3,6 +3,7 @@
 <html>
 <head>
     <title>Update Borrower</title>
+    <link rel="stylesheet" href="Theme.css">
 </head>
 <body>
 
