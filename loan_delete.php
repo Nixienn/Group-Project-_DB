@@ -1,6 +1,7 @@
 <?php include 'database.php'; ?>
 <html>
-<head><title>Delete Loan</title></head>
+<head><title>Delete Loan</title>
+</head><link rel="stylesheet" href="Theme.css">
 <body>
 <?php include 'menu.php'; ?>
 <h2>Delete Loan</h2>
