@@ -1,4 +1,5 @@
 <?php include 'database.php'; ?>
+<link rel="stylesheet" href="Theme.css">
 <html>
 <head><title>Update Equipment</title></head>
 <body>
